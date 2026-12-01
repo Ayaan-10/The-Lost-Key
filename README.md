@@ -1,23 +1,32 @@
 # LostKeys
 
-I made this game about a very small guy having a very inconvenient day. He goes out to get milk, trips, and loses his key. A potion master shrinks him so he can go looking for it, and the trail leads through a sewer to a rat who isn't giving the key back without a fight.
+A small 2D platform game about a guy who loses his key, gets shrunk, and has to get it back from a sewer rat.
+
+I made LostKeys because I wanted to build a game with my own little character and a weird, simple story. It started with a trip to get milk and turned into a sewer adventure with a rat boss at the end.
 
 ## Play
 
-The browser version is here:
+**Browser build:** [Play LostKeys](https://ayaan-10.github.io/The-Lost-Key/)
 
-[Play LostKeys](https://ayaan-10.github.io/The-Lost-Key/)
+Move through the street and sewer, get past the hazards, then fight the rat and take back the key. The rat has a few attacks, so watch its warnings and get out of the way. The game has an ending when you recover the key.
 
-Use **A/D** or the **arrow keys** to move, and **Space** to jump. In the rat fight, press **J** or click to throw your wing. Press **E** or click near the key to interact. Press **R** to restart.
+## Controls
 
-## About the game
+- **A / D** or **Left / Right arrows** — move
+- **Space** — jump
+- **W / S** or **Up / Down arrows** — climb in the sewer
+- **E** — interact with the key or lever
+- **J** or **left mouse click** — throw your wing during the rat fight
+- **R** — restart
 
-LostKeys is a small 2D platform game made in Godot 4.7. It starts on the street, continues through a sewer with ladders and hazards, and ends with a rat boss fight. The rat uses ground slams, rolling attacks, and acid drops, so watch the warnings and jump or move clear. Beat it, pick up the key, and you've got it back.
+## Run from source
 
-## Run it yourself
+Open `project.godot` in Godot 4.7 and run the project. The repository includes a web export in `web-export/` for browser play.
 
-1. Install Godot 4.7.
-2. Clone or download this repository.
-3. Import `project.godot` in Godot and run the project.
+## Screenshot
 
+![LostKeys gameplay](gameplay-screenshot.png)
 
+## Notes
+
+I made the game in Godot. If you followed a tutorial while making it, add its name and a sentence about what you changed here. Likewise, if you used AI for minor help, say what you used it for here. Keep only the notes that apply to your project.
